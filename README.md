@@ -39,3 +39,14 @@
    git clone <your-repository-url>
    open Detective.xcodeproj
    ```
+3. 選用自訂素材（可選）：
+背景圖片：將偵探背景圖加入 Assets.xcassets 並命名為 detective_bg。
+背景音樂 / 音效：將 detective_bgm.mp3（或 clue_tap.wav、case_stamp.wav、case_solved.wav、case_wrong.wav）拖入專案並勾選 Target Membership；若未加入外部音檔，系統將自動啟用內建合成音效與氛圍配樂。
+按下 Cmd + R 即可於模擬器或實機啟動遊戲。
+📂 專案結構
+```
+Detective/
+├── DetectiveApp.swift      # App 進入點
+├── ContentView.swift       # 資料模型、@Observable 遊戲引擎、BGM 管理器與三階段完整 UI
+└── Assets.xcassets/        # AppIcon 與自訂背景素材 (detective_bg)
+```
